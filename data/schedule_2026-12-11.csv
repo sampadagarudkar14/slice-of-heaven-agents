@@ -1,0 +1,11 @@
+employee_id,name,role,shift_start,shift_end,station
+E01,Marco,shift manager,14:00,23:30,manager/expo
+E02,Priya,pizza maker,16:00,23:30,make-line 1
+E03,Diego,pizza maker,16:30,23:30,make-line 2
+E05,Tomas,oven/expo,16:30,23:30,oven
+E06,Aisha,cashier,16:00,22:00,front counter/phones
+E07,Ben,cashier,17:00,23:30,front counter/phones
+E08,Lena,delivery driver,16:30,23:30,delivery
+E09,Kofi,delivery driver,17:00,23:30,delivery
+E11,Rosa,dishwasher/prep,14:00,22:00,prep/dish
+E12,Jules,server,17:00,23:00,dining room

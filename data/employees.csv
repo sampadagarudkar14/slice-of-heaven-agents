@@ -1,0 +1,14 @@
+employee_id,name,role,hourly_rate_usd,max_hours_per_week,hours_scheduled_this_week,skills,friday_availability,status_2026_12_11
+E01,Marco,shift manager,24.0,45,36,manager;oven;expo;cash,10:00-23:30,working
+E02,Priya,pizza maker,18.5,40,30,dough;make-line;oven,15:00-23:30,working
+E03,Diego,pizza maker,18.0,40,34,make-line;oven;wings,16:00-23:30,called out sick
+E04,Hannah,pizza maker,17.5,32,24,make-line;salads,16:00-23:30,available
+E05,Tomas,oven/expo,17.0,40,32,oven;expo;boxing,16:00-23:30,working
+E06,Aisha,cashier,15.5,30,22,cash;phones;customer service,16:00-22:00,working
+E07,Ben,cashier,15.0,25,20,cash;phones,17:00-23:30,called out sick
+E08,Lena,delivery driver,14.0,35,28,delivery,16:00-23:30,working
+E09,Kofi,delivery driver,14.0,35,33,delivery,17:00-23:30,working
+E10,Sam,delivery driver,14.0,30,18,delivery,17:00-23:30,available
+E11,Rosa,dishwasher/prep,15.0,40,30,dish;prep;dough,14:00-22:00,working
+E12,Jules,server,13.0,30,26,server;cash;customer service,17:00-23:00,working
+E13,Nina,pizza maker,18.0,40,39,make-line;oven;dough,16:00-23:30,available (near weekly max)
