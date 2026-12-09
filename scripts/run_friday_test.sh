@@ -14,7 +14,7 @@ P
 )
 claude -p "$PROMPT" \
   --agent pizzeria-orchestrator \
-  --allowedTools "Agent" "Read" "Grep" "Glob" "Bash(python3:*)" "Write(reports/**)" \
+  --allowedTools "Agent" "Read" "Grep" "Glob" "Bash(python3:*)" "Edit(reports/**)" \
   --output-format stream-json --verbose \
-  > tests/logs/friday-orchestrator-run.jsonl
-echo "Done. Log: tests/logs/friday-orchestrator-run.jsonl"
+  > tests/logs/friday-orchestrator-run${RUN:-}.jsonl
+echo "Done. Log: tests/logs/friday-orchestrator-run${RUN:-}.jsonl"
