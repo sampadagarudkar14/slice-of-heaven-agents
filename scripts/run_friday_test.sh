@@ -12,7 +12,7 @@ forecast to the others, resolve any conflicts, and produce the consolidated acti
 expected-output format. Save it to reports/friday-2026-12-11-action-plan.md.
 P
 )
-claude -p "$PROMPT" \
+claude -p "$PROMPT" < /dev/null \
   --agent pizzeria-orchestrator \
   --allowedTools "Agent" "Read" "Grep" "Glob" "Bash(python3:*)" "Edit(reports/**)" \
   --output-format stream-json --verbose \
