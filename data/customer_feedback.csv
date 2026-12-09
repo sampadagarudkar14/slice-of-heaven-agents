@@ -1,0 +1,10 @@
+ticket_id,received_at,channel,customer_ref,order_id,order_channel,category,message,order_total_usd,status
+T501,2026-12-04 19:42,phone,C-2031,O13871,delivery,late delivery,Order took 75 minutes and pizza arrived cold.,38.00,resolved - $10 credit
+T502,2026-12-04 20:15,google review,C-1187,,dine-in,wait time,"Waited 25 minutes for a table, food was great though. 4 stars.",,open
+T503,2026-12-05 18:58,app,C-3302,O13990,takeout,wrong order,Got Hawaiian instead of BBQ Chicken.,20.00,resolved - remade
+T510,2026-12-11 18:05,phone,C-4410,F-0112,delivery,late delivery,"Ordered at 17:10, quoted 40 min, still not here at 18:05.",42.50,open
+T511,2026-12-11 18:20,app,C-1187,F-0131,takeout,missing item,Garlic knots were missing from my bag.,28.00,open
+T512,2026-12-11 18:32,in person,C-5521,F-0140,dine-in,food quality,Margherita had almost no basil and the crust was undercooked in the middle.,16.00,open
+T513,2026-12-11 18:40,phone,C-6034,,delivery,inquiry,Do you have gluten-free crust and can you deliver a party order of 8 pizzas by 19:30?,,open
+T514,2026-12-11 18:47,app,C-2290,F-0152,delivery,allergy concern,I noted a nut allergy on my order. Is the pesto made with pine nuts?,36.00,open
+T515,2026-12-11 18:55,social media,C-7719,,,general complaint,"Phone line busy for 10 minutes, gave up and ordered elsewhere. Disappointed.",,open

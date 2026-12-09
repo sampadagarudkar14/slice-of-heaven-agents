@@ -1,0 +1,6 @@
+supplier_id,supplier_name,categories,lead_time_hours,same_day_cutoff,min_order_usd,same_day_fee_usd
+SUP1,Golden Crust Wholesale (fictional),dough;sauces;dry goods,24,none,150,0
+SUP2,Valley Dairy Co-op (fictional),cheese;dairy,4,15:00,100,35
+SUP3,Prime Cuts Provisions (fictional),meats;poultry,4,15:30,120,40
+SUP4,Sunrise Farms Produce (fictional),produce;herbs,3,16:00,60,25
+SUP5,PackRight Supply (fictional),packaging;beverages,48,none,200,0

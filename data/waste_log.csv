@@ -1,0 +1,55 @@
+date,ingredient_id,ingredient_name,quantity_wasted,reason,cost_usd
+2026-11-23,I12,Fresh basil,2.3,wilted/expired,2.07
+2026-11-23,I07,Mushrooms,2.2,spoiled,6.60
+2026-11-24,I07,Mushrooms,1.3,spoiled,3.90
+2026-11-24,I15,Spinach,1.5,wilted/expired,4.80
+2026-11-24,I01,Pizza dough ball (large),8.3,over-proofed,5.40
+2026-11-24,I18,Chicken wings (raw),1.0,expired,3.90
+2026-11-24,I10,Grilled chicken,1.3,expired,6.37
+2026-11-25,I12,Fresh basil,2.2,wilted/expired,1.98
+2026-11-25,I07,Mushrooms,1.6,spoiled,4.80
+2026-11-25,I15,Spinach,1.8,wilted/expired,5.76
+2026-11-25,I01,Pizza dough ball (large),7.6,over-proofed,4.94
+2026-11-25,I10,Grilled chicken,0.9,expired,4.41
+2026-11-26,I01,Pizza dough ball (large),4.1,over-proofed,2.67
+2026-11-26,I18,Chicken wings (raw),0.8,expired,3.12
+2026-11-26,I10,Grilled chicken,0.6,expired,2.94
+2026-11-27,I12,Fresh basil,3.4,wilted/expired,3.06
+2026-11-27,I01,Pizza dough ball (large),9.4,over-proofed,6.11
+2026-11-27,I10,Grilled chicken,0.8,expired,3.92
+2026-11-28,I12,Fresh basil,2.2,wilted/expired,1.98
+2026-11-28,I15,Spinach,1.4,wilted/expired,4.48
+2026-11-28,I01,Pizza dough ball (large),4.9,over-proofed,3.19
+2026-11-28,I10,Grilled chicken,1.5,expired,7.35
+2026-11-29,I15,Spinach,1.7,wilted/expired,5.44
+2026-11-29,I10,Grilled chicken,1.6,expired,7.84
+2026-11-30,I12,Fresh basil,1.7,wilted/expired,1.53
+2026-11-30,I07,Mushrooms,1.5,spoiled,4.50
+2026-11-30,I15,Spinach,1.5,wilted/expired,4.80
+2026-11-30,I10,Grilled chicken,1.0,expired,4.90
+2026-12-01,I12,Fresh basil,2.6,wilted/expired,2.34
+2026-12-01,I07,Mushrooms,0.7,spoiled,2.10
+2026-12-01,I15,Spinach,1.4,wilted/expired,4.48
+2026-12-01,I10,Grilled chicken,0.7,expired,3.43
+2026-12-02,I12,Fresh basil,3.8,wilted/expired,3.42
+2026-12-02,I07,Mushrooms,1.0,spoiled,3.00
+2026-12-02,I15,Spinach,1.8,wilted/expired,5.76
+2026-12-02,I01,Pizza dough ball (large),7.6,over-proofed,4.94
+2026-12-02,I18,Chicken wings (raw),2.4,expired,9.36
+2026-12-03,I12,Fresh basil,3.7,wilted/expired,3.33
+2026-12-03,I07,Mushrooms,0.6,spoiled,1.80
+2026-12-03,I15,Spinach,1.7,wilted/expired,5.44
+2026-12-03,I01,Pizza dough ball (large),6.7,over-proofed,4.36
+2026-12-03,I18,Chicken wings (raw),2.2,expired,8.58
+2026-12-03,I10,Grilled chicken,0.4,expired,1.96
+2026-12-04,I07,Mushrooms,1.6,spoiled,4.80
+2026-12-04,I15,Spinach,1.1,wilted/expired,3.52
+2026-12-04,I01,Pizza dough ball (large),8.2,over-proofed,5.33
+2026-12-04,I10,Grilled chicken,0.6,expired,2.94
+2026-12-05,I12,Fresh basil,2.0,wilted/expired,1.80
+2026-12-05,I07,Mushrooms,2.2,spoiled,6.60
+2026-12-05,I15,Spinach,1.0,wilted/expired,3.20
+2026-12-05,I01,Pizza dough ball (large),5.7,over-proofed,3.71
+2026-12-06,I15,Spinach,1.0,wilted/expired,3.20
+2026-12-06,I01,Pizza dough ball (large),5.5,over-proofed,3.58
+2026-12-06,I10,Grilled chicken,1.4,expired,6.86

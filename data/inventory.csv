@@ -1,0 +1,24 @@
+ingredient_id,ingredient_name,unit,on_hand,par_level,reorder_point,unit_cost_usd,supplier_id,shelf_life_days,days_until_expiry_of_oldest_lot
+I01,Pizza dough ball (large),each,95,220,140,0.65,SUP1,3,3
+I02,Mozzarella cheese,lb,48,130,80,3.40,SUP2,14,10
+I03,Tomato sauce,lb,70,90,45,1.10,SUP1,7,5
+I04,Pepperoni,lb,14,40,22,5.20,SUP3,21,18
+I05,Italian sausage,lb,16,25,12,4.60,SUP3,7,5
+I06,Green peppers,lb,12,18,9,1.80,SUP4,6,2
+I07,Mushrooms,lb,19,15,8,3.00,SUP4,5,1
+I08,Red onions,lb,20,15,8,1.20,SUP4,14,10
+I09,Black olives,lb,9,8,4,3.60,SUP1,30,25
+I10,Grilled chicken,lb,9,22,12,4.90,SUP3,4,2
+I11,BBQ sauce,lb,14,10,5,2.10,SUP1,30,28
+I12,Fresh basil,oz,10,30,16,0.90,SUP4,4,1
+I13,Pineapple,lb,10,10,5,2.30,SUP4,5,3
+I14,Ham,lb,11,12,6,4.40,SUP3,7,5
+I15,Spinach,lb,13,8,4,3.20,SUP4,4,1
+I16,Parmesan,lb,6,8,4,9.50,SUP2,30,25
+I17,Ricotta,lb,12,10,5,4.10,SUP2,10,6
+I18,Chicken wings (raw),lb,38,70,40,3.90,SUP3,3,2
+I19,Romaine lettuce,lb,14,12,6,2.00,SUP4,6,4
+I20,Garlic butter,lb,9,8,4,3.30,SUP1,14,12
+I21,Mascarpone tiramisu portion,each,6,20,10,2.40,SUP2,5,4
+I22,Soda bottle 20oz,each,240,200,100,0.70,SUP5,180,170
+I23,Pizza box (large),each,110,300,180,0.45,SUP5,365,365
