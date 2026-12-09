@@ -17,7 +17,7 @@ Project instructions for Claude Code. This repository is a Business Analytics un
   - stock, purchasing, waste → `inventory-manager`
   - staffing, kitchen workflow → `operations-manager`
   - complaints, inquiries, allergens → `customer-service`
-- Compute numbers from `data/` with Python (standard-library `csv`). Don't estimate them. State the date range and any assumptions.
+- Compute numbers with `python3 scripts/pizzeria_calc.py` (or standard-library Python for anything it doesn't cover). Don't estimate them. State the date range and any assumptions.
 - Never modify files in `data/` by hand. To change sample data, edit `scripts/generate_sample_data.py` and re-run it.
 - After editing any agent file, run `python3 scripts/validate_agents.py`. It must pass.
 

@@ -6,7 +6,7 @@ Five Claude Code subagents work as one operations team for a fictional single-lo
 
 | Agent (`name`) | Persona | Role | Model | Tools | Writes files? |
 |---|---|---|---|---|---|
-| `pizzeria-orchestrator` | Gianna Rossi, General Manager | Coordinates, delegates, consolidates | inherit | `Agent(4 specialists)`, Read, Grep, Glob, Write | Yes, to `reports/` only |
+| `pizzeria-orchestrator` | Gianna Rossi, General Manager | Coordinates, delegates, verifies, consolidates | inherit | `Agent(4 specialists)`, Read, Grep, Glob, Bash (calculator only), Write | Yes, to `reports/` only |
 | `sales-analyst` | Maya Chen, Business Analyst | Revenue, product mix, peak hours, forecast | sonnet | Read, Grep, Glob, Bash | No (`Write`, `Edit` disallowed) |
 | `inventory-manager` | Leo Marchetti, Purchasing & Inventory | Shortages, purchase orders, waste | sonnet | Read, Grep, Glob, Bash | No (`Write`, `Edit` disallowed) |
 | `operations-manager` | Andre Okafor, Kitchen & Ops Manager | Scheduling, capacity, workflow, prep | sonnet | Read, Grep, Glob, Bash | No (`Write`, `Edit` disallowed) |
@@ -92,6 +92,8 @@ Every agent file has the same body structure: **Persona, Expertise, Skills, Resp
 | customer-service → operations | Process fixes (expo check for missing sides, phone coverage) |
 
 ### Guardrails
+- **One source of numbers:** specialists and the orchestrator compute figures with the shared read-only `scripts/pizzeria_calc.py` (`summary`, `forecast`, `ingredients`, `waste`, `staff`). The orchestrator verifies with it and does not override specialists with hand arithmetic (a lesson from test run 2, see `docs/test-results.md`).
+- **Personas are not staff:** task owners must be real employees from `data/employees.csv`.
 - **Least privilege:** only the orchestrator can write, and only to `reports/`. Specialists cannot edit files.
 - **No fabrication:** every agent is told to use only `data/` and to label assumptions.
 - **Safety first:** allergen answers come only from recipe data, include a cross-contact warning and are escalated.

@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 mkdir -p tests/logs
 run() {  # agent, prompt
   claude -p "$2" --agent "$1" --allowedTools "Read" "Grep" "Glob" "Bash(python3:*)" \
-    --output-format stream-json --verbose > "tests/logs/$1-smoke.jsonl" 2>&1
+    --output-format stream-json --verbose < /dev/null > "tests/logs/$1-smoke.jsonl" 2>&1
   echo "$1 exit=$?"
 }
 run sales-analyst "Using data/sales_transactions.csv, report total revenue, number of orders and AOV for the 4 weeks, the top 3 items by revenue, and the average Friday orders per hour for 17:00-21:00." &

@@ -10,7 +10,7 @@ Five agents work together. An **orchestrator** breaks a business problem into ta
 
 | Agent | File | What it does |
 |---|---|---|
-| 🧭 **Orchestrator** | [`.claude/agents/pizzeria-orchestrator.md`](.claude/agents/pizzeria-orchestrator.md) | Coordinates the specialists, passes the forecast between them, resolves conflicts, and writes the consolidated plan to `reports/` |
+| 🧭 **Orchestrator** | [`.claude/agents/pizzeria-orchestrator.md`](.claude/agents/pizzeria-orchestrator.md) | Coordinates the specialists, passes the forecast between them, verifies their numbers, resolves conflicts, and writes the consolidated plan to `reports/` |
 | 📦 **Inventory Management** | [`.claude/agents/inventory-manager.md`](.claude/agents/inventory-manager.md) | Monitors ingredient stock, finds shortages, recommends purchase orders within supplier cutoffs, and reduces food waste |
 | 📈 **Sales Analytics** | [`.claude/agents/sales-analyst.md`](.claude/agents/sales-analyst.md) | Revenue, AOV, popular products, peak hours, and demand forecasts |
 | 💬 **Customer Service** | [`.claude/agents/customer-service.md`](.claude/agents/customer-service.md) | Triages inquiries and complaints, drafts policy-compliant replies, and handles allergen questions safely |
@@ -29,9 +29,11 @@ docs/test-results.md       Results of real test runs
 reports/                   Plans written by the orchestrator during tests
 scripts/generate_sample_data.py   Reproducible fictional data generator
 scripts/validate_agents.py        Validates agent files against the documented format
+scripts/pizzeria_calc.py          Shared read-only calculator the agents use (forecast, ingredients, waste, staff)
 scripts/run_smoke_tests.sh        Runs each specialist on its own
 scripts/run_friday_test.sh        Runs the full busy-Friday collaboration test
 tests/logs/                Raw stream-json logs from the test runs
+.claude/settings.json      Project permissions (allow writes to reports/, deny edits to data/)
 CLAUDE.md                  Project instructions for Claude Code
 ```
 
@@ -91,7 +93,13 @@ claude -p "Which ingredients expire within 2 days?" --agent inventory-manager --
 
 **4. See the loaded agents:** type `/agents` inside Claude Code.
 
-> Claude Code asks permission before an agent runs Python (Bash) or writes a file, unless you pre-approve it with `--allowedTools` as shown above.
+> Claude Code asks permission before an agent runs Python (Bash) or writes a file, unless you pre-approve it with `--allowedTools` as shown above. The project `.claude/settings.json` pre-approves writes to `reports/` and blocks edits to `data/`. It takes effect after you accept the workspace trust dialog once in an interactive session.
+
+**5. Use the calculator yourself.** The agents share a deterministic calculator, which you can also run directly:
+
+```bash
+python3 scripts/pizzeria_calc.py forecast --weekday Friday --uplift 0.40 --from-hour 14
+```
 
 ## Validation and testing
 
@@ -109,7 +117,7 @@ bash scripts/run_friday_test.sh
 
 - `validate_agents.py` checks each file's frontmatter (required fields, name rules, documented fields only, valid model, color and tools, existing `Agent()` references) and the required body sections.
 - The test scripts call the real Claude Code CLI and save complete logs in `tests/logs/`.
-- Results, including any problems found, are in [`docs/test-results.md`](docs/test-results.md). The busy-Friday plan the orchestrator produced is in [`reports/`](reports/).
+- **Test outcome:** all five agents loaded and ran. The final busy-Friday run (run 3) delegated to all four specialists with no permission denials, and its key figures were independently verified. Runs 1 and 2 exposed permission and calculation problems, which were fixed; see [`docs/test-results.md`](docs/test-results.md) for details. The busy-Friday plan the orchestrator produced is in [`reports/`](reports/).
 
 ## Limitations
 - The agents analyse static CSV snapshots. They are not connected to a live POS or scheduling system (a possible next step via MCP servers).

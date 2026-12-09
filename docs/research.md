@@ -83,13 +83,13 @@ The pizzeria's operating problems map onto five roles:
 
 | Role (agent) | Business question it answers | Responsibilities | Skills required | Tools |
 |---|---|---|---|---|
-| **Orchestrator** (`pizzeria-orchestrator`) | "What do we do tonight, in what order, and who owns it?" | Decompose the request, delegate, pass the forecast downstream, resolve conflicts, consolidate, set KPIs | Task decomposition, synthesis, prioritisation, KPI design | `Agent(...)`, Read, Grep, Glob, Write |
+| **Orchestrator** (`pizzeria-orchestrator`) | "What do we do tonight, in what order, and who owns it?" | Decompose the request, delegate, pass the forecast downstream, resolve conflicts, consolidate, set KPIs | Task decomposition, synthesis, prioritisation, KPI design | `Agent(...)`, Read, Grep, Glob, Bash (verification via calculator), Write |
 | **Inventory Management** (`inventory-manager`) | "Will we run out, what must we buy, and what will we waste?" | Shortage detection, purchase orders within supplier cutoffs, 86 risk, waste reduction | Bill-of-materials maths, par/reorder logic, supplier constraints, waste analysis | Read, Grep, Glob, Bash (Python) |
 | **Sales Analytics** (`sales-analyst`) | "How much will we sell, of what, and when?" | Revenue, AOV, product mix, peak hours, demand forecast | Descriptive analytics, time-series patterns, forecasting | Read, Grep, Glob, Bash (Python) |
 | **Customer Service** (`customer-service`) | "How do we make each unhappy guest whole, safely?" | Triage, policy-compliant replies, allergen safety, root causes | Service recovery, empathetic writing, policy application | Read, Grep, Glob (read-only) |
 | **Operations Management** (`operations-manager`) | "Do we have the people and capacity, and how should the kitchen run?" | Call-out coverage, labour cost and overtime, capacity check, workflow and prep plan | Scheduling, capacity maths, SOP design | Read, Grep, Glob, Bash (Python) |
 
-**Why Bash for the analysts?** Claude Code has no built-in spreadsheet tool. Running small Python scripts that use the standard-library `csv` module gives exact, reproducible numbers. This matters for a Business Analytics deliverable, because an LLM summing ~4,800 rows "by eye" would be unreliable. Each analyst is told to use Bash read-only, and `Write`/`Edit` are disallowed.
+**Why Bash for the analysts?** (See also the shared calculator `scripts/pizzeria_calc.py`, added after testing showed that ad-hoc heredoc scripts were often blocked by Claude Code's Bash safety checks.) Claude Code has no built-in spreadsheet tool. Running small Python scripts that use the standard-library `csv` module gives exact, reproducible numbers. This matters for a Business Analytics deliverable, because an LLM summing ~4,800 rows "by eye" would be unreliable. Each analyst is told to use Bash read-only, and `Write`/`Edit` are disallowed.
 
 **Why `sonnet` for the specialists and `inherit` for the orchestrator?** The specialists do well-scoped analysis where a fast, capable model is enough. The orchestrator does the hardest reasoning (synthesis and trade-offs), so it inherits whatever model the session runs.
 
